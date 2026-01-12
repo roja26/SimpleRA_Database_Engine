@@ -1,0 +1,40 @@
+#include"semanticParser.h"
+
+void executeCommand();
+
+void executeCLEAR();
+void executeCROSS();
+void executeDISTINCT();
+void executeEXPORT();
+void executeINDEX();
+void executeJOIN();
+void executeLIST();
+void executeLOAD();
+void executePRINT();
+void executePROJECTION();
+void executeRENAME();
+void executeSELECTION();
+void executeSORT();
+void executeSOURCE();
+void executeLOADMATRIX();
+void executePRINTMATRIX();
+void executeEXPORTMATRIX();
+void executeTRANSPOSE();
+void executeROTATE();
+bool executeCHECKANTISYM();
+void executeCROSSTRANSPOSE();
+void executeORDERBY();
+void executeGROUPBY();
+void executeSEARCH();
+void executeINSERT();
+void executeDELETE();
+void executeUPDATE();
+bool evaluateBinOp(int value1, int value2, BinaryOperator binaryOperator);
+void printRowCount(int rowCount);
+bool rowComp(const vector<int> &row1, const vector<int> &row2);
+void createTempTable(string tempTableName, Table* table);
+void copySortedTable(string sortedTableName, string tableName, bool isNewTable);
+void sortTable(bool isNewTable, string newTableName);
+BinaryOperator getBinaryOperator(string binaryOperator);
+bool splitAttribute(string attribute, string &functionName, string &attributeName);
+bool isNumeric(const std::string& str);
